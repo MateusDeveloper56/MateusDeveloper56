@@ -39,9 +39,9 @@ Atualmente, estou em uma fase de **lapidação técnica**. Com o objetivo de alc
 ### 📫 Vamos conectar?
 
 - 🌐 Meu Site: [mateusdev.com](https://mateusdev.com)
-- 💼 LinkedIn: [Seu Link do LinkedIn Aqui] ---
+- 💼 LinkedIn: [https://www.linkedin.com/in/mateusdeveloper56/](https://www.linkedin.com/in/mateusdeveloper56/)
 
 <div align="center">
   <p><i>Este foi o primeiro joguinho que criei, quebrando blocos... onde tudo começou!</i></p>
-  <img src="./quebra-blocos-c.gif" alt="GIF do jogo quebra blocos" width="50%">
+  <img src="./quebra-blocos-c.gif" alt="GIF do jogo quebra blocos" width="100%">
 </div>
